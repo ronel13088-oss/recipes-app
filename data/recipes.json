@@ -4,9 +4,10 @@
   "recipes-batch3.json",
   "recipes-batch4.json",
   "recipes-batch5.json",
+  "recipes-batch6.json",
   "recipes.json"
  ],
- "count": 79,
+ "count": 89,
  "recipes": [
   {
    "id": "onebody-protein-pancake",
@@ -7599,6 +7600,1143 @@
    "device_max": 22,
    "device_partial": false,
    "time_note": "בעמוד: \"זמן עבודה: 15 דק'\"; \"ההכנה אורכת כ-15 דקות בלבד, כולל תיבול והתארגנות, והבישול בנינג'ה עצמו אורך כ-20-22 דקות\" (זמן כולל לא מצוין)"
+  },
+  {
+   "id": "dailybis-protein-shakshuka-cottage",
+   "name": "שקשוקה עשירה בחלבון עם קוטג'",
+   "url": "https://dailybis.com/recipes/protein-shakshuka-cottage/",
+   "meal": "breakfast",
+   "equipment": [
+    "pan",
+    "stovetop"
+   ],
+   "equipment_any": [],
+   "active_minutes": 17,
+   "servings": 2,
+   "protein_g": 35,
+   "protein_basis": "source",
+   "protein_note": "למנה, לפי העמוד (ערכים תזונתיים למנה לפי נתוני USDA)",
+   "ingredients": [
+    {
+     "text": "2 כפיות שמן זית",
+     "canon": "שמן זית",
+     "pantry_basic": true,
+     "canon_all": [
+      "שמן זית"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 בצל בינוני, קצוץ",
+     "canon": "בצל",
+     "pantry_basic": false,
+     "canon_all": [
+      "בצל"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 פלפל אדום, פרוס לרצועות",
+     "canon": "פלפל",
+     "pantry_basic": false,
+     "canon_all": [
+      "פלפל"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "4 עגבניות בשלות, קצוצות, או קופסת עגבניות מרוסקות",
+     "canon": "עגבנייה",
+     "pantry_basic": false,
+     "canon_all": [],
+     "canon_any": [
+      "עגבנייה",
+      "עגבניות מרוסקות בקופסה"
+     ]
+    },
+    {
+     "text": "2 שיני שום, פרוס",
+     "canon": "שום",
+     "pantry_basic": false,
+     "canon_all": [
+      "שום"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "פפריקה מתוקה, כמון, מלח ופלפל, לפי הטעם",
+     "canon": "פפריקה",
+     "pantry_basic": true,
+     "canon_all": [
+      "פפריקה",
+      "כמון",
+      "מלח",
+      "פלפל שחור"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "4 ביצים L",
+     "canon": "ביצה",
+     "pantry_basic": false,
+     "canon_all": [
+      "ביצה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "250 גרם קוטג' 3%",
+     "canon": "קוטג׳",
+     "pantry_basic": false,
+     "canon_all": [
+      "קוטג׳"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 פיתה מקמח מלא",
+     "canon": "פיתה",
+     "pantry_basic": false,
+     "canon_all": [
+      "פיתה"
+     ],
+     "canon_any": []
+    }
+   ],
+   "short_note": "מחבת אחת, קוטג' בתוך השקשוקה במקום עוד ביצים. 35 גרם חלבון למנה לפי העמוד.",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "מחממים שמן זית במחבת רחבה על אש בינונית-גבוהה. מוסיפים בצל ופלפל ומטגנים 3 דקות עד שמתרככים.",
+     "timer_min": 3
+    },
+    {
+     "text": "מוסיפים שום, פפריקה וכמון לחצי דקה, ואז את העגבניות ומלח. מבשלים 4 דקות עד שהרוטב מסמיך מעט.",
+     "timer_min": 4
+    },
+    {
+     "text": "יוצרים 4 גומות ברוטב, שוברים לתוכן את הביצים ומפזרים כפות קוטג' ביניהן.",
+     "timer_min": null
+    },
+    {
+     "text": "מכסים ומבשלים על אש בינונית 4–5 דקות, עד שהחלבון יציב והחלמון עדיין רך.",
+     "timer_min": 4,
+     "timer_max": 5
+    },
+    {
+     "text": "מגישים ישר מהמחבת עם הפיתות.",
+     "timer_min": null
+    }
+   ],
+   "device_min": 11,
+   "device_max": 12,
+   "device_partial": false,
+   "total_minutes": 17,
+   "time_note": "בעמוד: הכנה 5 דק', בישול 12 דק' (בישול פעיל במחבת); סה\"כ 17 דק'"
+  },
+  {
+   "id": "dailybis-tuna-tomato-arugula-pasta",
+   "name": "פסטה מקמח מלא עם טונה, עגבניות שרי ורוקט",
+   "url": "https://dailybis.com/recipes/tuna-tomato-arugula-pasta/",
+   "meal": "lunchbox",
+   "equipment": [
+    "stovetop",
+    "pan"
+   ],
+   "equipment_any": [],
+   "active_minutes": 17,
+   "servings": 2,
+   "protein_g": 48,
+   "protein_basis": "source",
+   "protein_note": "למנה, לפי העמוד (ערכים תזונתיים למנה לפי נתוני USDA)",
+   "ingredients": [
+    {
+     "text": "180 גרם יבשה פסטה מקמח מלא (כ־400 גרם מבושלת)",
+     "canon": "פסטה",
+     "pantry_basic": false,
+     "canon_all": [
+      "פסטה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 קופסאות טונה במים, מסוננות",
+     "canon": "טונה בקופסה",
+     "pantry_basic": false,
+     "canon_all": [
+      "טונה בקופסה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1½ כוסות עגבניות שרי, חצויות",
+     "canon": "עגבניית שרי",
+     "pantry_basic": false,
+     "canon_all": [
+      "עגבניית שרי"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 שיני שום, פרוס",
+     "canon": "שום",
+     "pantry_basic": false,
+     "canon_all": [
+      "שום"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 כף שמן זית",
+     "canon": "שמן זית",
+     "pantry_basic": true,
+     "canon_all": [
+      "שמן זית"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 חופנים רוקט",
+     "canon": "רוקט",
+     "pantry_basic": false,
+     "canon_all": [
+      "רוקט"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 כפות פרמזן מגורר",
+     "canon": "פרמזן",
+     "pantry_basic": false,
+     "canon_all": [
+      "פרמזן"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "צ'ילי גרוס, מלח ופלפל, לפי הטעם",
+     "canon": "צ׳ילי גרוס",
+     "pantry_basic": true,
+     "canon_all": [
+      "צ׳ילי גרוס",
+      "מלח",
+      "פלפל שחור"
+     ],
+     "canon_any": []
+    }
+   ],
+   "short_note": "הרוטב מוכן בזמן שהפסטה מתבשלת. נאכלת גם קרה כסלט פסטה, יומיים במקרר לפי העמוד. 48 גרם חלבון למנה לפי העמוד.",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "מבשלים את הפסטה במים רותחים ומלוחים לפי ההוראות על האריזה (בדרך כלל 9–11 דקות). שומרים חצי כוס ממי הבישול.",
+     "timer_min": 9,
+     "timer_max": 11
+    },
+    {
+     "text": "בזמן הזה מחממים שמן זית במחבת, מוסיפים שום וצ'ילי לחצי דקה, ואז את עגבניות השרי ל־4 דקות עד שמתרככות.",
+     "timer_min": 4
+    },
+    {
+     "text": "מוסיפים את הטונה ומפרקים אותה במזלג.",
+     "timer_min": null
+    },
+    {
+     "text": "מעבירים את הפסטה למחבת עם כמה כפות ממי הבישול ומערבבים דקה עד שהכול מתאחד.",
+     "timer_min": 1
+    },
+    {
+     "text": "מכבים את האש, מערבבים פנימה את הרוקט ומגישים עם פרמזן.",
+     "timer_min": null
+    }
+   ],
+   "device_min": 10,
+   "device_max": 12,
+   "device_partial": false,
+   "total_minutes": 17,
+   "time_note": "בעמוד: הכנה 5 דק', בישול 12 דק'; סה\"כ 17 דק' (הרוטב מוכן במחבת בזמן שהפסטה מתבשלת, לכן הזמן הפעיל נלקח כסה\"כ)"
+  },
+  {
+   "id": "dailybis-cottage-rice-cakes-zaatar",
+   "name": "פריכיות עם קוטג', עגבנייה וזעתר",
+   "url": "https://dailybis.com/recipes/cottage-rice-cakes-zaatar/",
+   "meal": "breakfast",
+   "equipment": [],
+   "equipment_any": [],
+   "active_minutes": 3,
+   "servings": 1,
+   "protein_g": 15,
+   "protein_basis": "source",
+   "protein_note": "למנה, לפי העמוד (ערכים תזונתיים למנה לפי נתוני USDA)",
+   "ingredients": [
+    {
+     "text": "2 פריכיות אורז מלא",
+     "canon": "פריכיות אורז",
+     "pantry_basic": false,
+     "canon_all": [
+      "פריכיות אורז"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "125 גרם קוטג' 3% (חצי גביע)",
+     "canon": "קוטג׳",
+     "pantry_basic": false,
+     "canon_all": [
+      "קוטג׳"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 עגבנייה קטנה, פרוסה",
+     "canon": "עגבנייה",
+     "pantry_basic": false,
+     "canon_all": [
+      "עגבנייה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 כפית זעתר",
+     "canon": "זעתר",
+     "pantry_basic": true,
+     "canon_all": [
+      "זעתר"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "שמן זית, כמה טיפות",
+     "canon": "שמן זית",
+     "pantry_basic": true,
+     "canon_all": [
+      "שמן זית"
+     ],
+     "canon_any": []
+    }
+   ],
+   "short_note": "בלי בישול, 3 דקות. בעמוד מסווג כנשנוש; 15 גרם חלבון למנה לפי העמוד.",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "מורחים את הקוטג' על הפריכיות.",
+     "timer_min": null
+    },
+    {
+     "text": "מסדרים מעל פרוסות עגבנייה.",
+     "timer_min": null
+    },
+    {
+     "text": "מפזרים זעתר, מזלפים שמן זית ואוכלים מיד, לפני שהפריכיות מתרככות.",
+     "timer_min": null
+    }
+   ],
+   "device_min": null,
+   "device_max": null,
+   "device_partial": false,
+   "total_minutes": 3,
+   "time_note": "בעמוד: הכנה 3 דק', בישול: בלי"
+  },
+  {
+   "id": "today-banana-date-pb-protein-shake",
+   "name": "שייק חלבון בננה, תמר וחמאת בוטנים",
+   "url": "https://www.today-protein.co.il/recipe1.html",
+   "meal": "shake",
+   "equipment": [
+    "blender"
+   ],
+   "equipment_any": [],
+   "active_minutes": null,
+   "servings": 1,
+   "protein_g": 28,
+   "protein_basis": "source",
+   "protein_note": "למנה, לפי העמוד (הגרסה 'בננה תמר חמאת בוטנים'; בעמוד עוד כמה שייקים)",
+   "ingredients": [
+    {
+     "text": "סקופ אבקת חלבון בטעם וניל",
+     "canon": "אבקת חלבון",
+     "pantry_basic": false,
+     "canon_all": [
+      "אבקת חלבון"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "חצי בננה קפואה",
+     "canon": "בננה",
+     "pantry_basic": false,
+     "canon_all": [
+      "בננה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "תמר מג'הול אחד",
+     "canon": "תמר",
+     "pantry_basic": false,
+     "canon_all": [
+      "תמר"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "כפית חמאת בוטנים טבעית",
+     "canon": "חמאת בוטנים",
+     "pantry_basic": false,
+     "canon_all": [
+      "חמאת בוטנים"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "כוס חלב פרה/ שיבולת שועל/ סויה / שקדים",
+     "canon": "חלב",
+     "pantry_basic": false,
+     "canon_all": [],
+     "canon_any": [
+      "חלב",
+      "תחליף חלב",
+      "חלב סויה",
+      "חלב שקדים"
+     ]
+    }
+   ],
+   "short_note": "5 מרכיבים לבלנדר. 28 גרם חלבון לפי העמוד. זמן הכנה לא מצוין בעמוד.",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "מכניסים את כל הרכיבים לבלנדר.",
+     "timer_min": null
+    },
+    {
+     "text": "מערבלים עד למרקם אחיד.",
+     "timer_min": null
+    }
+   ],
+   "device_min": null,
+   "device_max": null,
+   "device_partial": false,
+   "time_note": "זמן הכנה לא מצוין בעמוד"
+  },
+  {
+   "id": "today-chocolate-banana-protein-pancakes",
+   "name": "פנקייק שוקולד־בננה חלבון",
+   "url": "https://www.today-protein.co.il/recipe7.html",
+   "meal": "breakfast",
+   "equipment": [
+    "pan",
+    "stovetop"
+   ],
+   "equipment_any": [],
+   "active_minutes": 15,
+   "servings": "כ־8 פנקייקים קטנים",
+   "protein_g": 45,
+   "protein_basis": "source",
+   "protein_note": "לכל המתכון (כ־8 פנקייקים), לפי העמוד; בעמוד מוגדר כהערכה ('בערך 45 גרם'), כ־5.6 גרם לפנקייק",
+   "ingredients": [
+    {
+     "text": "1 בננה בשלה",
+     "canon": "בננה",
+     "pantry_basic": false,
+     "canon_all": [
+      "בננה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 ביצים",
+     "canon": "ביצה",
+     "pantry_basic": false,
+     "canon_all": [
+      "ביצה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "½ כוס קמח שיבולת שועל",
+     "canon": "קמח שיבולת שועל",
+     "pantry_basic": false,
+     "canon_all": [
+      "קמח שיבולת שועל"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 מנת אבקת חלבון TODAY שוקולד",
+     "canon": "אבקת חלבון",
+     "pantry_basic": false,
+     "canon_all": [
+      "אבקת חלבון"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 כף קקאו",
+     "canon": "אבקת קקאו",
+     "pantry_basic": false,
+     "canon_all": [
+      "אבקת קקאו"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "⅓–½ כוס חלב",
+     "canon": "חלב",
+     "pantry_basic": false,
+     "canon_all": [
+      "חלב"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 כפית אבקת אפייה",
+     "canon": "אבקת אפייה",
+     "pantry_basic": true,
+     "canon_all": [
+      "אבקת אפייה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "קורט מלח",
+     "canon": "מלח",
+     "pantry_basic": true,
+     "canon_all": [
+      "מלח"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "אופציונלי: 1 כף שוקולד צ׳יפס",
+     "canon": "שוקולד מריר",
+     "pantry_basic": false,
+     "canon_all": [
+      "שוקולד מריר"
+     ],
+     "canon_any": []
+    }
+   ],
+   "short_note": "מחבת אחת, בלילה בקערה. כל המתכון כ־45 גרם חלבון לפי העמוד (הערכה של העמוד).",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "מועכים את הבננה ומערבבים עם הביצים והחלב (מתחילים ב־⅓ כוס חלב ומוסיפים לפי הצורך).",
+     "timer_min": null
+    },
+    {
+     "text": "מוסיפים את יתר הרכיבים ומערבבים לבלילה אחידה.",
+     "timer_min": null
+    },
+    {
+     "text": "מניחים לבלילה לעמוד 3 דקות.",
+     "timer_min": 3
+    },
+    {
+     "text": "מטגנים במחבת משומנת על אש בינונית־נמוכה, 2–3 דקות מכל צד. לא לבשל בחום גבוה כדי למנוע ייבוש.",
+     "timer_min": 2,
+     "timer_max": 3
+    },
+    {
+     "text": "מגישים מיד.",
+     "timer_min": null
+    }
+   ],
+   "device_min": 4,
+   "device_max": 6,
+   "device_partial": true,
+   "time_note": "בעמוד: \"זמן הכנה: 15 דקות\" (זמן כולל לא מצוין); זמן המחבת לסבב אחד, מספר הסבבים לא מצוין"
+  },
+  {
+   "id": "proteins-coffee-protein-shake",
+   "name": "שייק חלבון קפה (התרנגול)",
+   "url": "https://www.proteins.co.il/protein-recipes/protein-smoothie-recipes/",
+   "meal": "shake",
+   "equipment": [
+    "blender"
+   ],
+   "equipment_any": [],
+   "active_minutes": null,
+   "servings": 1,
+   "protein_g": null,
+   "protein_basis": null,
+   "ingredients": [
+    {
+     "text": "¾ כוס חלב שקדים",
+     "canon": "חלב שקדים",
+     "pantry_basic": false,
+     "canon_all": [
+      "חלב שקדים"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "½ כוס מים",
+     "canon": "מים",
+     "pantry_basic": true,
+     "canon_all": [
+      "מים"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "סקופ אבקת חלבון (וניל/ שוקולד)",
+     "canon": "אבקת חלבון",
+     "pantry_basic": false,
+     "canon_all": [
+      "אבקת חלבון"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "כוס אספרסו/ כף אבקת קפה מומסת במים חמים",
+     "canon": "קפה",
+     "pantry_basic": false,
+     "canon_all": [
+      "קפה"
+     ],
+     "canon_any": []
+    }
+   ],
+   "short_note": "שייק קפה עם חלבון לבוקר, 4 מרכיבים. בעמוד עוד כמה שייקים. חלבון לא מצוין לשייק הזה בעמוד.",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "טוחנים את כל הרכיבים בבלנדר.",
+     "timer_min": null
+    },
+    {
+     "text": "מעבירים לכוס ושותים.",
+     "timer_min": null
+    }
+   ],
+   "device_min": null,
+   "device_max": null,
+   "device_partial": false,
+   "time_note": "זמן הכנה לא מצוין בעמוד"
+  },
+  {
+   "id": "avivit-chicken-breast-vegetable-stirfry",
+   "name": "חזה עוף מוקפץ עם ירקות",
+   "url": "https://avivitstudio.co.il/chicken-breast-with-vegetables/",
+   "meal": "dinner",
+   "equipment": [
+    "pan",
+    "stovetop"
+   ],
+   "equipment_any": [],
+   "active_minutes": 15,
+   "servings": 4,
+   "protein_g": 39,
+   "protein_basis": "source",
+   "protein_note": "למנה של 150 גרם, לפי העמוד (\"ערכים תזונתיים למנה 150 גרם\")",
+   "ingredients": [
+    {
+     "text": "500 גרם חזה עוף חתוך לרצועות / קוביות",
+     "canon": "חזה עוף",
+     "pantry_basic": false,
+     "canon_all": [
+      "חזה עוף"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 בצל חתוך לפרוסות",
+     "canon": "בצל",
+     "pantry_basic": false,
+     "canon_all": [
+      "בצל"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 כפות שמן זית / שמן קנולה",
+     "canon": "שמן זית",
+     "pantry_basic": true,
+     "canon_all": [],
+     "canon_any": [
+      "שמן זית",
+      "שמן"
+     ]
+    },
+    {
+     "text": "½ כוס חד־פעמית רוטב סויה",
+     "canon": "רוטב סויה",
+     "pantry_basic": false,
+     "canon_all": [
+      "רוטב סויה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "כף סילאן טבעי",
+     "canon": "סילאן",
+     "pantry_basic": false,
+     "canon_all": [
+      "סילאן"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "צ׳ילי גרוס לפי הטעם",
+     "canon": "צ׳ילי גרוס",
+     "pantry_basic": true,
+     "canon_all": [
+      "צ׳ילי גרוס"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 קישואים מגולפים לרצועות בעזרת קולפן ירקות",
+     "canon": "קישוא",
+     "pantry_basic": false,
+     "canon_all": [
+      "קישוא"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 גזר מגולף לרצועות בעזרת קולפן ירקות",
+     "canon": "גזר",
+     "pantry_basic": false,
+     "canon_all": [
+      "גזר"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "¼ כרוב חתוך לרצועות דקות",
+     "canon": "כרוב",
+     "pantry_basic": false,
+     "canon_all": [
+      "כרוב"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "כוסברה קצוצה לפי הטעם",
+     "canon": "כוסברה",
+     "pantry_basic": false,
+     "canon_all": [
+      "כוסברה"
+     ],
+     "canon_any": []
+    }
+   ],
+   "short_note": "מחבת אחת, מתכון של דיאטנית קלינית. בעמוד מומלץ להגיש עם 5 כפות אורז או 100 גרם איטריות אורז. 39 גרם חלבון למנה של 150 גרם לפי העמוד.",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "מחממים מחבת רחבה עם 2 כפות שמן.",
+     "timer_min": null
+    },
+    {
+     "text": "מוסיפים את הבצל ומאדים כמה דקות, עד שהוא מתרכך ומתחיל להזהיב מעט.",
+     "timer_min": null
+    },
+    {
+     "text": "מוסיפים את חזה העוף ומערבבים עד שהוא \"נסגר\" ומשנה את צבעו מכל הצדדים.",
+     "timer_min": null
+    },
+    {
+     "text": "מוסיפים רוטב סויה, צ׳ילי גרוס, כף סילאן ומעט מלח.",
+     "timer_min": null
+    },
+    {
+     "text": "מוסיפים את הקישואים, הגזר והכרוב, ומערבבים כמה דקות עד שהירקות מתרככים מעט אך עדיין שומרים על מרקם.",
+     "timer_min": null
+    },
+    {
+     "text": "מערבבים היטב ומבשלים עוד כמה דקות, עד שהטעמים נספגים.",
+     "timer_min": null
+    },
+    {
+     "text": "מוסיפים פטרוזיליה קצוצה, טועמים ומתקנים תיבול לפי הצורך.",
+     "timer_min": null
+    }
+   ],
+   "device_min": 10,
+   "device_max": 10,
+   "device_partial": false,
+   "total_minutes": 15,
+   "time_note": "בעמוד: זמן הכנה 5 דקות, זמן בישול 10 דקות (הקפצה פעילה במחבת); סה\"כ 15 דק'"
+  },
+  {
+   "id": "nutrola-chicken-spinach-feta-pan",
+   "name": "מחבת עוף, תרד ופטה",
+   "url": "https://nutrola.app/he/blog/chicken-spinach-feta-15-minute-high-protein-recipe",
+   "meal": "dinner",
+   "equipment": [
+    "pan",
+    "stovetop"
+   ],
+   "equipment_any": [],
+   "active_minutes": 15,
+   "servings": 2,
+   "protein_g": 42,
+   "protein_basis": "source",
+   "protein_note": "למנה, לפי העמוד (חושב בעמוד לפי נתוני USDA)",
+   "ingredients": [
+    {
+     "text": "300 גרם חזה עוף ללא עצם וללא עור",
+     "canon": "חזה עוף",
+     "pantry_basic": false,
+     "canon_all": [
+      "חזה עוף"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "150 גרם תרד טרי",
+     "canon": "תרד",
+     "pantry_basic": false,
+     "canon_all": [
+      "תרד"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "60 גרם פטה מפוררת",
+     "canon": "גבינת פטה",
+     "pantry_basic": false,
+     "canon_all": [
+      "גבינת פטה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 כף שמן זית (15 מ\"ל)",
+     "canon": "שמן זית",
+     "pantry_basic": true,
+     "canon_all": [
+      "שמן זית"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 שיני שום, קצוצות",
+     "canon": "שום",
+     "pantry_basic": false,
+     "canon_all": [
+      "שום"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 כף מיץ לימון",
+     "canon": "לימון",
+     "pantry_basic": false,
+     "canon_all": [
+      "לימון"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "מלח ופלפל שחור לפי הטעם",
+     "canon": "מלח",
+     "pantry_basic": true,
+     "canon_all": [
+      "מלח",
+      "פלפל שחור"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "אופציונלי: קמצוץ של פתיתי פלפל חריף",
+     "canon": "צ׳ילי גרוס",
+     "pantry_basic": true,
+     "canon_all": [
+      "צ׳ילי גרוס"
+     ],
+     "canon_any": []
+    }
+   ],
+   "short_note": "מחבת אחת, 12–15 דקות מההתחלה ועד ההגשה. בעמוד גם גרסה לעלייה במסה עם אורז (58 גרם חלבון למנה). 42 גרם חלבון למנה לפי העמוד.",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "מייבשים את חזה העוף עם מגבת נייר וחותכים לפרוסות דקות או לקוביות בגובה של כ-1 ס\"מ. מתבלים במלח, פלפל וחצי מכמות השום הקצוץ.",
+     "timer_min": 2
+    },
+    {
+     "text": "מניחים מחבת גדולה על חום בינוני-גבוה, מוסיפים את שמן הזית ומחכים עד שהוא מתחיל לבעבע.",
+     "timer_min": 1
+    },
+    {
+     "text": "מוסיפים את העוף בשכבה אחת, בלי להעמיס. מבשלים בלי להזיז 2–3 דקות עד שהצד התחתון מזהיב, הופכים ומבשלים עוד 2–3 דקות עד שהעוף מבושל לחלוטין.",
+     "timer_min": 5,
+     "timer_max": 6
+    },
+    {
+     "text": "מפחיתים לחום בינוני, מוסיפים את השום הנותר ומערבבים 15 שניות. מוסיפים את כל התרד בבת אחת ומערבבים עם מלקחיים עד שהוא מתרכך לחלוטין.",
+     "timer_min": 2,
+     "timer_max": 3
+    },
+    {
+     "text": "מסירים מהחום, סוחטים מיץ לימון, מפוררים פטה מעל ומוסיפים פתיתי פלפל חריף אם רוצים. מגישים מיד.",
+     "timer_min": 1
+    }
+   ],
+   "device_min": 7,
+   "device_max": 9,
+   "device_partial": false,
+   "total_minutes": 15,
+   "time_note": "בעמוד: \"זמן פעיל כולל: 12 עד 15 דקות\" (נלקח הגבול העליון)"
+  },
+  {
+   "id": "passi-chicken-rice-one-pot",
+   "name": "חזה עוף עם אורז בסיר אחד",
+   "url": "https://passi.co.il/%D7%97%D7%96%D7%94-%D7%A2%D7%95%D7%A3-%D7%A2%D7%9D-%D7%90%D7%95%D7%A8%D7%96-%D7%91%D7%A1%D7%99%D7%A8-%D7%90%D7%97%D7%93-%D7%9E%D7%AA%D7%9B%D7%95%D7%9F-%D7%A7%D7%9C-%D7%95%D7%98%D7%A2%D7%99%D7%9D/",
+   "meal": "lunchbox",
+   "equipment": [
+    "stovetop"
+   ],
+   "equipment_any": [],
+   "active_minutes": 10,
+   "servings": 4,
+   "protein_g": null,
+   "protein_basis": null,
+   "ingredients": [
+    {
+     "text": "500 גרם חזה עוף חתוך לקוביות או לרצועות",
+     "canon": "חזה עוף",
+     "pantry_basic": false,
+     "canon_all": [
+      "חזה עוף"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "כוס וחצי אורז לבן ארוך (מומלץ בסמטי או אורז פרסי)",
+     "canon": "אורז לבן",
+     "pantry_basic": false,
+     "canon_all": [
+      "אורז לבן"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "3 כפות שמן זית",
+     "canon": "שמן זית",
+     "pantry_basic": true,
+     "canon_all": [
+      "שמן זית"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "בצל בינוני קצוץ דק",
+     "canon": "בצל",
+     "pantry_basic": false,
+     "canon_all": [
+      "בצל"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 שיני שום כתושות",
+     "canon": "שום",
+     "pantry_basic": false,
+     "canon_all": [
+      "שום"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "כף פפריקה מתוקה",
+     "canon": "פפריקה",
+     "pantry_basic": true,
+     "canon_all": [
+      "פפריקה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "חצי כפית כמון (אופציונלי)",
+     "canon": "כמון",
+     "pantry_basic": true,
+     "canon_all": [
+      "כמון"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "מלח ופלפל שחור לפי הטעם",
+     "canon": "מלח",
+     "pantry_basic": true,
+     "canon_all": [
+      "מלח",
+      "פלפל שחור"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "3 כוסות מים רותחים או ציר עוף (לשדרוג הטעם)",
+     "canon": "מים",
+     "pantry_basic": true,
+     "canon_all": [],
+     "canon_any": [
+      "מים",
+      "ציר עוף"
+     ]
+    },
+    {
+     "text": "חופן פטרוזיליה קצוצה, לעיטור (אופציונלי)",
+     "canon": "פטרוזיליה",
+     "pantry_basic": false,
+     "canon_all": [
+      "פטרוזיליה"
+     ],
+     "canon_any": []
+    }
+   ],
+   "short_note": "עוף ואורז בסיר אחד, 4 מנות לקופסאות לכמה ימים. חלבון לא מצוין בעמוד.",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "מחממים שמן זית בסיר רחב ושטוח, מוסיפים את קוביות העוף ומטגנים 3-4 דקות עד שהן מזהיבות מבחוץ. מוציאים לקערה ושומרים בצד (הן יסיימו את הבישול בהמשך).",
+     "timer_min": 3,
+     "timer_max": 4
+    },
+    {
+     "text": "באותו סיר מטגנים את הבצל הקצוץ עד הזהבה קלה, כ-2 דקות.",
+     "timer_min": 2
+    },
+    {
+     "text": "מוסיפים את השום הכתוש ומטגנים דקה נוספת.",
+     "timer_min": 1
+    },
+    {
+     "text": "מוסיפים את האורז ואת התבלינים לסיר ומערבבים היטב עד שהאורז מצופה בשמן ובתבלינים. מחממים הכל יחד כ-2 דקות תוך ערבוב מדי פעם.",
+     "timer_min": 2
+    },
+    {
+     "text": "מחזירים את העוף לסיר, מוסיפים מים רותחים או ציר, מתבלים במלח ופלפל שחור ומערבבים קלות. מכסים ומבשלים על להבה נמוכה כ-18-20 דקות, עד שהאורז סופג את כל הנוזלים ומתרכך.",
+     "timer_min": 18,
+     "timer_max": 20
+    },
+    {
+     "text": "פותחים את הסיר בזהירות, מפזרים פטרוזיליה קצוצה ומגישים חם.",
+     "timer_min": null
+    }
+   ],
+   "device_min": 26,
+   "device_max": 29,
+   "device_partial": false,
+   "total_minutes": 30,
+   "time_note": "בעמוד: זמן הכנה 10 דקות, זמן בישול כולל 20 דקות, זמן כולל 30 דקות; לפי השלבים, כ-8–9 דק' מהבישול הן טיגון פעיל והשאר בישול מכוסה (פסיבי)"
+  },
+  {
+   "id": "matkonit-ninja-grill-salmon",
+   "name": "סלמון בנינג'ה גריל כמו במסעדות",
+   "url": "https://matkonit.com/%D7%A1%D7%9C%D7%9E%D7%95%D7%9F-%D7%91%D7%A0%D7%99%D7%A0%D7%92%D7%94-%D7%92%D7%A8%D7%99%D7%9C-%D7%9B%D7%9E%D7%95-%D7%91%D7%9E%D7%A1%D7%A2%D7%93%D7%95%D7%AA/",
+   "meal": "dinner",
+   "equipment": [],
+   "equipment_any": [
+    [
+     "grill",
+     "ninja_foodi"
+    ]
+   ],
+   "active_minutes": 10,
+   "servings": 3,
+   "protein_g": 56,
+   "protein_basis": "source",
+   "protein_note": "למנת הגשה, לפי העמוד",
+   "ingredients": [
+    {
+     "text": "4-5 נתחי דג סלמון",
+     "canon": "סלמון",
+     "pantry_basic": false,
+     "canon_all": [
+      "סלמון"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 כף שמן",
+     "canon": "שמן",
+     "pantry_basic": true,
+     "canon_all": [
+      "שמן"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 שן שום כתושה",
+     "canon": "שום",
+     "pantry_basic": false,
+     "canon_all": [
+      "שום"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "2 כפות צ'ילי מתוק",
+     "canon": "רוטב צ׳ילי מתוק",
+     "pantry_basic": false,
+     "canon_all": [
+      "רוטב צ׳ילי מתוק"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "3 כפות רוטב סויה",
+     "canon": "רוטב סויה",
+     "pantry_basic": false,
+     "canon_all": [
+      "רוטב סויה"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "1 כף דבש",
+     "canon": "דבש",
+     "pantry_basic": false,
+     "canon_all": [
+      "דבש"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "½ כפית מלח ים אטלנטי",
+     "canon": "מלח",
+     "pantry_basic": true,
+     "canon_all": [
+      "מלח"
+     ],
+     "canon_any": []
+    },
+    {
+     "text": "קורט פלפל שחור",
+     "canon": "פלפל שחור",
+     "pantry_basic": true,
+     "canon_all": [
+      "פלפל שחור"
+     ],
+     "canon_any": []
+    }
+   ],
+   "short_note": "מקור לנינג'ה גריל; בפודי – Air Crisp (התאמה שלנו). מרינדה בקערה והמכשיר עושה את השאר. 56 גרם חלבון למנה לפי העמוד.",
+   "ninja_bake_adaptation": false,
+   "steps": [
+    {
+     "text": "מערבבים בקערה שמן, שן שום כתושה, צ'ילי מתוק, רוטב סויה, דבש, מלח ים וקורט פלפל שחור.",
+     "timer_min": null
+    },
+    {
+     "text": "מברישים את נתחי הסלמון במרינדה מכל הצדדים ומניחים במכשיר הנינג'ה כשהחלק של העור פונה לרשת.",
+     "timer_min": null
+    },
+    {
+     "text": "מפעילים תוכנית גריל מדיום למשך 10 דקות.",
+     "timer_min": 10
+    }
+   ],
+   "device_min": 10,
+   "device_max": 10,
+   "device_partial": false,
+   "total_minutes": 20,
+   "time_note": "בעמוד: זמן הכנה 10 דק', זמן בישול/אפייה 10 דק' (בנינג'ה, פסיבי); סה\"כ 20 דק'"
   },
   {
    "id": "protein-cookies-oat-choc",
