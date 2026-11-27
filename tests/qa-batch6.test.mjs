@@ -124,3 +124,19 @@ test('new canons כרוב, פריכיות אורז, רוקט are in aliases and 
     assert.deepEqual(missing, []);
   }
 });
+
+test('batch 6 QA fix: pancake protein is per pancake (5.6), not whole recipe', () => {
+  const r = rawBy['today-chocolate-banana-protein-pancakes'];
+  assert.equal(r.protein_g, 5.6);
+  assert.equal(r.servings, '8 פנקייקים');
+  assert.ok(!/לכל המתכון/.test(r.protein_note));
+  assert.equal(by['today-chocolate-banana-protein-pancakes'].protein_g, 5.6);
+});
+
+test('no recipe states whole-recipe protein unless servings is 1', () => {
+  for (const r of raw.recipes) {
+    if (r.protein_note && /לכל המתכון/.test(r.protein_note)) {
+      assert.match(String(r.servings ?? ''), /^1$/, r.id + ': protein_note says whole recipe but servings is ' + r.servings);
+    }
+  }
+});
